@@ -1,0 +1,32 @@
+.itemContainer {
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 0 4px #00000010;
+  margin: 20px;
+  overflow: hidden;
+}
+.itemName {
+  font-weight: 600;
+  color: #393e46;
+  font-size: 16px;
+  text-align: center;
+}
+.itemImage {
+  max-width: 100%;
+}
+.buttonContainer {
+  display: flex;
+  justify-content: space-around;
+}
+.itemButton {
+  padding: 12px 20px;
+  margin: 15px auto;
+  border: none;
+  color: white;
+  background: rgb(0, 113, 10);
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  vertical-align: center;
+}

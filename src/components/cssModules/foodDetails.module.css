@@ -1,0 +1,37 @@
+.recipeCard {
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px #00000020;
+  margin: 20px auto;
+  padding: 20px;
+}
+.recipeName {
+  color: #393e46;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+.recipeImage {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.recipeDetails {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.recipeInstructions {
+  margin-bottom: 30px;
+  border-radius: 5px;
+  line-height: 1.5;
+}
+.recipeInstructions ol {
+  margin: 0;
+}
+.recipeInstructions ol li {
+  color: #aaacaa;
+  margin: 10px 0;
+}
